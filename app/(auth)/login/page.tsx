@@ -1,11 +1,9 @@
 'use client'
 
 import { useState } from 'react'
-import { useRouter } from 'next/navigation'
 import { auth, googleProvider, githubProvider, signInWithPopup, signInAnonymously } from '@/lib/firebase'
 
 export default function LoginPage() {
-  const router = useRouter()
   const [loading, setLoading] = useState<string | null>(null)
   const [message, setMessage] = useState<{ type: 'error' | 'success'; text: string } | null>(null)
 
@@ -16,14 +14,13 @@ export default function LoginPage() {
       googleProvider.setCustomParameters({ prompt: 'select_account' })
       const result = await signInWithPopup(auth, googleProvider)
       if (result.user) {
-        // Save minimal session info and redirect
         localStorage.setItem('paisa_user', JSON.stringify({
           uid: result.user.uid,
           email: result.user.email,
-          name: result.user.displayName,
+          name: result.user.displayName || result.user.email?.split('@')[0],
           photoURL: result.user.photoURL,
         }))
-        router.push('/')
+        window.location.href = '/'
       }
     } catch (error: any) {
       console.error("Google Auth error:", error)
@@ -44,10 +41,10 @@ export default function LoginPage() {
         localStorage.setItem('paisa_user', JSON.stringify({
           uid: result.user.uid,
           email: result.user.email,
-          name: result.user.displayName,
+          name: result.user.displayName || result.user.email?.split('@')[0],
           photoURL: result.user.photoURL,
         }))
-        router.push('/')
+        window.location.href = '/'
       }
     } catch (error: any) {
       console.error("GitHub Auth error:", error)
@@ -59,22 +56,16 @@ export default function LoginPage() {
     }
   }
 
-  async function handleDemoAccess() {
+  function handleDemoAccess() {
     setLoading('demo')
     try {
-      const result = await signInAnonymously(auth)
       localStorage.setItem('paisa_user', JSON.stringify({
-        uid: result.user.uid,
-        name: 'Guest Founder',
-        email: 'founder@demo.paisa.app',
+        uid: 'demo-guest-founder',
+        name: 'Aditya (Guest Founder)',
+        email: 'founder@paisa.app',
       }))
-      router.push('/')
-    } catch (e: any) {
-      // Fallback direct navigate
-      router.push('/')
-    } finally {
-      setLoading(null)
-    }
+    } catch (e) {}
+    window.location.href = '/'
   }
 
   return (
@@ -144,9 +135,10 @@ export default function LoginPage() {
           <div className="space-y-3">
             {/* Google button */}
             <button
+              type="button"
               onClick={handleGoogleLogin}
               disabled={Boolean(loading)}
-              className="w-full flex items-center justify-center gap-3 py-3.5 px-6 rounded-xl font-semibold text-sm transition-all duration-200 relative overflow-hidden group shadow-md"
+              className="w-full flex items-center justify-center gap-3 py-3.5 px-6 rounded-xl font-semibold text-sm transition-all duration-200 relative overflow-hidden group shadow-md cursor-pointer"
               style={{
                 background: loading === 'google' ? 'var(--bg-hover)' : 'linear-gradient(135deg, #f97316, #ea580c)',
                 color: 'white',
@@ -175,7 +167,7 @@ export default function LoginPage() {
                 type="button"
                 onClick={handleGithubLogin}
                 disabled={Boolean(loading)}
-                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-xs font-semibold transition-colors"
+                className="flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
                 style={{ background: 'var(--bg-hover)', border: '1px solid var(--border)', color: '#e2e8f0' }}
               >
                 {loading === 'github' ? (
@@ -193,8 +185,7 @@ export default function LoginPage() {
               <button
                 type="button"
                 onClick={handleDemoAccess}
-                disabled={Boolean(loading)}
-                className="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl text-xs font-semibold text-amber-400 hover:text-amber-300 transition-colors"
+                className="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl text-xs font-semibold text-amber-400 hover:text-amber-300 transition-colors cursor-pointer"
                 style={{ background: 'var(--bg-hover)', border: '1px solid rgba(251, 191, 36, 0.2)' }}
               >
                 <span>⚡ Guest Demo</span>
