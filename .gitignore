@@ -1,0 +1,53 @@
+# Environment variables
+.env*.local
+!.env.example
+
+# Firebase Admin SDK service account (CRITICAL: Never commit)
+firebase-admin.json
+*-firebase-adminsdk-*.json
+.firebase/
+
+
+# Supabase service role keys (document only, never actual keys)
+supabase/service-role-key.txt
+
+# Build outputs
+.next/
+out/
+dist/
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Vercel
+.vercel
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache

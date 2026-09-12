@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-syne: 'Syne', sans-serif;
+  --font-space-mono: 'Space Mono', monospace;
+
+  /* Paisa brand */
+  --brand-orange: #f97316;
+  --brand-yellow: #fbbf24;
+  --brand-pink:   #f43f5e;
+  --brand-purple: #a855f7;
+  --brand-teal:   #14b8a6;
+
+  /* Surface */
+  --bg-base:    #0a0a0f;
+  --bg-surface: #111118;
+  --bg-card:    #16161f;
+  --bg-hover:   #1c1c28;
+  --border:     rgba(255,255,255,0.07);
+  --border-accent: rgba(249,115,22,0.3);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg-base);
+  color: #e2e8f0;
+  font-family: var(--font-syne);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 2px; }
+
+/* Selection */
+::selection { background: rgba(249,115,22,0.3); }
+
+/* Glow effects */
+.glow-orange { box-shadow: 0 0 40px rgba(249,115,22,0.15); }
+.glow-teal   { box-shadow: 0 0 40px rgba(20,184,166,0.15); }
+.glow-purple { box-shadow: 0 0 40px rgba(168,85,247,0.15); }
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #f97316 0%, #fbbf24 50%, #f43f5e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Card base */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.card-hover {
+  transition: border-color 0.2s, transform 0.2s;
+}
+.card-hover:hover {
+  border-color: var(--border-accent);
+  transform: translateY(-1px);
+}
+
+/* Noise texture overlay */
+.noise::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  border-radius: inherit;
+}

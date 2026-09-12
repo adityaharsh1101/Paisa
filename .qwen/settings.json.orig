@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(c:\\Users\\adity\\Desktop\\Projects\\CORE_INTELLIGENCE\\INSTRUCTIONS/**)"
+    ]
+  }
+}

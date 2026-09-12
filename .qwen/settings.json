@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(c:\\Users\\adity\\Desktop\\Projects\\CORE_INTELLIGENCE\\INSTRUCTIONS/**)",
+      "Read(c:\\Users\\adity\\Desktop\\Projects\\CORE_INTELLIGENCE\\STANDARDS/**)",
+      "Read(c:\\Users\\adity\\Desktop\\Projects\\CORE_INTELLIGENCE\\TODO/**)",
+      "Bash(npm install *)",
+      "Bash(mkdir *)",
+      "Bash(npm run *)"
+    ]
+  },
+  "$version": 3
+}

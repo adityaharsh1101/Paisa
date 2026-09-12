@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "source": ".",
+    "target": "paisa",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
