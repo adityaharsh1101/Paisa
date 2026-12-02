@@ -1,0 +1,151 @@
+{
+  "version": "2026.12.02",
+  "registryUrl": "https://hashlilly.in/ecosystem.json",
+  "excludedProjects": [
+    "Midnight Skies",
+    "NeonStudio",
+    "SAGA"
+  ],
+  "legalEntity": {
+    "name": "HASHLILLY (OPC) PRIVATE LIMITED",
+    "cin": "U62099PB2026OPC068567",
+    "udyam": "UDYAM-PB-20-0003915",
+    "address": "399, MANNAT ENCLAVE -2, BHABAT SUB TEHSIL, Zirakpur, Rajpura, Mohali- 140603, Punjab, India",
+    "grievanceEmail": "tech.hashlilly@gmail.com",
+    "mission": "Advertising automation platforms, software engineering, and experimental laboratory systems.",
+    "noticeTemplate": "© {year} HASHLILLY (OPC) PRIVATE LIMITED. All rights reserved. {product} is a software product operated by HASHLILLY (OPC) PRIVATE LIMITED."
+  },
+  "hashlillyModules": [
+    {
+      "name": "DeskAI",
+      "parent": "Hashlilly",
+      "url": "https://hashlilly.in/deskai",
+      "summary": "AI coding and product runtime module inside Hashlilly."
+    },
+    {
+      "name": "LillyPost",
+      "parent": "Hashlilly",
+      "url": "https://hashlilly.in/lillypost",
+      "summary": "Outreach and lifecycle publishing module inside Hashlilly."
+    },
+    {
+      "name": "InfluenceOS",
+      "parent": "Hashlilly",
+      "url": "https://hashlilly.in/influence-os",
+      "summary": "Creator and campaign operating module inside Hashlilly."
+    },
+    {
+      "name": "ResumeEngine",
+      "parent": "Hashlilly",
+      "url": "https://hashlilly.in/resume-engine",
+      "summary": "Career and resume intelligence module inside Hashlilly."
+    }
+  ],
+  "projects": [
+    {
+      "id": "hashlilly",
+      "name": "Hashlilly",
+      "url": "https://hashlilly.in",
+      "tag": "STUDIO & LABS",
+      "summary": "Parent software studio and automation platform (includes DeskAI, LillyPost, InfluenceOS, and ResumeEngine)."
+    },
+    {
+      "id": "soulamore",
+      "name": "Soulamore",
+      "url": "https://soulamore.com",
+      "tag": "WELLBEING",
+      "summary": "Peer-support community and self-reflection space."
+    },
+    {
+      "id": "thatsmissing",
+      "name": "That's Missing",
+      "url": "https://thatsmissing.com",
+      "tag": "VENTURE INTEL",
+      "summary": "Friction signal research and startup opportunity discovery engine."
+    },
+    {
+      "id": "boozedin",
+      "name": "BoozedIN",
+      "url": "https://boozedin.com",
+      "tag": "HOSPITALITY",
+      "summary": "Professional network for beverage, brewing, and hospitality teams."
+    },
+    {
+      "id": "terraclaw",
+      "name": "Terraclaw",
+      "url": "https://terraclaw.web.app",
+      "tag": "SPATIAL TECH",
+      "summary": "Urban modeling, environmental robotics, and spatial telemetry platform."
+    },
+    {
+      "id": "wardrobe",
+      "name": "wardrobe.",
+      "url": "https://wardrobe.hashlilly.com",
+      "tag": "PERSONAL OS",
+      "summary": "Intentional digital closet, outfit intelligence, and cost-per-wear tracker."
+    },
+    {
+      "id": "rojgaar",
+      "name": "Rojgaar",
+      "url": "https://rojgaar.hashlilly.com",
+      "tag": "LOCAL WORK",
+      "summary": "Construction craftspeople, surplus materials, and milestone escrow platform."
+    },
+    {
+      "id": "metro-connect",
+      "name": "MetroConnect",
+      "url": "https://metro-connect.web.app",
+      "tag": "TRANSIT",
+      "summary": "Privacy-first urban metro companion, cab splits, and women's safety mesh."
+    },
+    {
+      "id": "paani-pop",
+      "name": "PAANI POP",
+      "url": "https://paani-pop.web.app",
+      "tag": "CIVIC MEDIA",
+      "summary": "Sponsor-funded free packaged drinking water distribution network."
+    },
+    {
+      "id": "gods-eye",
+      "name": "God's Eye",
+      "url": "https://gods-eye.web.app",
+      "tag": "TELEMETRY",
+      "summary": "Global infrastructure, orbital, and telemetry intelligence platform."
+    },
+    {
+      "id": "syncnode",
+      "name": "SyncNode",
+      "url": "https://syncnode-hashlilly.web.app",
+      "tag": "DEVICE SYNC",
+      "summary": "Local-first encrypted synchronization between trusted devices."
+    },
+    {
+      "id": "telegram-drive",
+      "name": "Telegram Drive",
+      "url": "https://telegram-drive-hashlilly.web.app",
+      "tag": "STORAGE",
+      "summary": "Portable desktop storage mount and WebDAV sync utility."
+    },
+    {
+      "id": "signal-pro",
+      "name": "Signal Pro",
+      "url": "https://signal-pro-hashlilly.web.app",
+      "tag": "MARKETS",
+      "summary": "Real-time market telemetry and AI analysis terminal."
+    },
+    {
+      "id": "paisa",
+      "name": "Paisa",
+      "url": "https://paisa-hashlilly.web.app",
+      "tag": "FINANCE",
+      "summary": "Personal and team ledger, forecasting, and expense intelligence."
+    },
+    {
+      "id": "ayuos",
+      "name": "AyuOS",
+      "url": "https://ayuos-hashlilly.web.app",
+      "tag": "HEALTHCARE OS",
+      "summary": "Private family health record vault and clinical trend tracker."
+    }
+  ]
+}

@@ -18,7 +18,9 @@ dist/
 
 # Dependencies
 node_modules/
-package-lock.json
+
+# Secrets
+*service_account*.json
 
 # Vercel
 .vercel

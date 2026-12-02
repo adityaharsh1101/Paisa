@@ -20,7 +20,7 @@ export default function LoginPage() {
           name: result.user.displayName || result.user.email?.split('@')[0],
           photoURL: result.user.photoURL,
         }))
-        window.location.href = '/'
+        window.location.href = '/dashboard'
       }
     } catch (error: any) {
       console.error("Google Auth error:", error)
@@ -44,7 +44,7 @@ export default function LoginPage() {
           name: result.user.displayName || result.user.email?.split('@')[0],
           photoURL: result.user.photoURL,
         }))
-        window.location.href = '/'
+        window.location.href = '/dashboard'
       }
     } catch (error: any) {
       console.error("GitHub Auth error:", error)
@@ -65,7 +65,7 @@ export default function LoginPage() {
         email: 'founder@paisa.app',
       }))
     } catch (e) {}
-    window.location.href = '/'
+    window.location.href = '/dashboard'
   }
 
   return (

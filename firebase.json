@@ -1,4 +1,14 @@
 {
+  "firestore": [
+    {
+      "database": "(default)",
+      "rules": "firestore.rules"
+    },
+    {
+      "database": "ai-studio-6dc25c98-ee99-403d-a5c8-d55ec270cb05",
+      "rules": "firestore.rules"
+    }
+  ],
   "hosting": {
     "source": ".",
     "target": "paisa",
